@@ -1,0 +1,58 @@
+$navbg: rgb(176, 201, 235);
+$acolor: #131212;
+$fontfamily: sans-serif;
+$fontweight: 550;
+$hoverbg: rgb(154, 180, 216);
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+}
+
+nav {
+    background-color: $navbg;
+    display: flex;
+    justify-content: space-between;
+
+    ul {
+        list-style: none;
+    }
+
+    li {
+        display: inline-block;
+    }
+
+    a {
+        display: block;
+        text-decoration: none;
+        padding: 20px 30px;
+        color: $acolor;
+        font-family: $fontfamily;
+        font-weight: $fontweight;
+    }
+
+
+}
+
+nav a:hover {
+    background-color: $hoverbg;
+}
+
+#rightmenu {
+    padding: 20px;
+    float: right;
+    color: $acolor;
+    font-family: $fontfamily;
+    font-weight: $fontweight;
+
+
+}
+@media(max-width:700px){
+    nav{
+        flex-direction: column;
+    }
+    li{
+        width: 100%;
+        display: block;
+    }
+}

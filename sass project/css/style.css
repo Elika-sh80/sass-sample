@@ -1,0 +1,46 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+nav {
+  background-color: rgb(176, 201, 235);
+  display: flex;
+  justify-content: space-between;
+}
+nav ul {
+  list-style: none;
+}
+nav li {
+  display: inline-block;
+}
+nav a {
+  display: block;
+  text-decoration: none;
+  padding: 20px 30px;
+  color: #131212;
+  font-family: sans-serif;
+  font-weight: 550;
+}
+
+nav a:hover {
+  background-color: rgb(154, 180, 216);
+}
+
+#rightmenu {
+  padding: 20px;
+  float: right;
+  color: #131212;
+  font-family: sans-serif;
+  font-weight: 550;
+}
+
+@media (max-width: 700px) {
+  nav {
+    flex-direction: column;
+  }
+  li {
+    width: 100%;
+    display: block;
+  }
+}/*# sourceMappingURL=style.css.map */
